@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VamosBet</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+header{
+background:#111;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid gold;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:gold;
+}
+
+.balance{
+background:#1d1d1d;
+padding:10px 20px;
+border-radius:20px;
+color:#00ff88;
+}
+
+nav{
+display:flex;
+justify-content:space-around;
+background:#181818;
+padding:12px;
+}
+
+nav button{
+background:none;
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.banner{
+padding:40px;
+text-align:center;
+background:linear-gradient(90deg,#1b5e20,#0d47a1);
+}
+
+.banner h1{
+font-size:40px;
+color:gold;
+}
+
+.banner p{
+margin-top:10px;
+font-size:18px;
+}
+
+.matches{
+padding:20px;
+}
+
+.match{
+background:#1b1b1b;
+margin:15px 0;
+padding:20px;
+border-radius:10px;
+}
+
+.match h3{
+margin-bottom:10px;
+}
+
+.odds{
+display:flex;
+justify-content:space-between;
+margin-top:15px;
+}
+
+.odds button{
+width:30%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:gold;
+font-weight:bold;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">⚽ VamosBet</div>
+<div class="balance">Balance: 100 ETB</div>
+</header>
+
+<nav>
+<button>Home</button>
+<button>Live</button>
+<button>Bets</button>
+<button>Wallet</button>
+<button>Profile</button>
+</nav>
+
+<div class="banner">
+<h1>Predict & Win</h1>
+<p>Predict football matches and win rewards.</p>
+</div>
+
+<div class="matches">
+
+<div class="match">
+<h3>Manchester United vs Arsenal</h3>
+
+<div class="odds">
+<button>1<br>2.10</button>
+<button>X<br>3.20</button>
+<button>2<br>2.90</button>
+</div>
+
+</div>
+
+<div class="match">
+<h3>Barcelona vs Real Madrid</h3>
+
+<div class="odds">
+<button>1<br>2.30</button>
+<button>X<br>3.40</button>
+<button>2<br>2.40</button>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
